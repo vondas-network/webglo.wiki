@@ -5,10 +5,33 @@
 <p align="center"><em>decentralized video art on the Bitcoin blockchain</em></p>
 
 # Project Overview
-*webglo*, or WebGL Ordinals, is a pioneering video art project that embeds high-fidelity, browser-rendered graphics onto the Bitcoin blockchain using the Ordinals protocol. Leveraging WebGL—a web-based evolution of OpenGL—and native Javascript/HTML5, this project transforms the blockchain into a canvas for dynamic, GPU-driven art. It’s a bold step forward in decentralized creativity, merging the permanence of the Bitcoin network with the limitless potential of real-time graphics.
+*webglo*, or WebGL Ordinals, is a pioneering video art project that embeds high-fidelity, browser-rendered graphics onto the Bitcoin blockchain using the Ordinals protocol. Leveraging WebGL—a web-based evolution of OpenGL—and native Javascript/HTML5, this project transforms the blockchain into a canvas for dynamic, GPU-driven art. It’s a bold step forward in decentralized creativity, merging the permanence of the Bitcoin network with the limitless potential of real-time graphics. The project with the focus of hosting video art on the Bitcoin using the Ordinals protocol. Each Ordinal is an individual file that contains HTML, Javascript and a GLSL fragment shader that renders a generative graphic. These graphics render directly from the blockchain and are viewable inside a web browser.
+
+# Project Highlights 
+* The dimensions of the web graphics are defined by the device.
+* No external dependencies; HTML5 + Javascript is all you need.
+* Example of Bitcoin Ordinals as decentralized public storage.
+* Bring abstract video art to Bitcoin
+
+- Built on WebGL—a graphics engine behind everything from games to VR, rooted in 30 years of OpenGL legacy (like the user-friendly Three.js)—this piece delivers top-tier visuals directly from Bitcoin, using only HTML5 and Javascript, no extras needed.
+- Blockchain as Medium
+One of the first HTML5 + WebGL video art websites etched onto Bitcoin via the Ordinals protocol, it reimagines the blockchain as an artistic space, not just a ledger.
+- Compact shaders—small code snippets with no size limits—power the visuals, making them modular and adaptable to any screen size, seamlessly bridging digital and physical realms.
+- It’s interactive, censorship-resistant, and permanently owned via Bitcoin’s immutable network—drawing tech-savvy and crypto-curious viewers into a fresh art form.
+
+# Protocol Restrictions
+* Standard limit: 4 MB per individual inscription, constrained by Bitcoin’s block size.
+* Practical limits: Often much smaller (e.g., 60 KB for images, 200 KB for GIFs) depending on the tool or service used.
+* Recursive inscriptions: Can exceed 4 MB in total size by combining multiple inscriptions, though each part remains under 4 MB.
+
+# Use Cases
+- Decentralized web technology (HTML + Javascript)
+- Decentralized code library storage
+- Decentralized lambdas
+- Public text document storage
+- Public image storage
 
 # Links to Ordinals
-
 | Inscription #   | On-chain Preview |
 | -------- | ------- |
 | #11635450 | [link](https://ordinals.com/preview/5518d36079b3cc854dba0bd6497ec078fbaa996ebd53e908150c845d6a56a463i0) |
