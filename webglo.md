@@ -9,7 +9,7 @@
 
 # Links to Ordinals
 
-| Inscription    | On-chain Preview |
+| Inscription #   | On-chain Preview |
 | -------- | ------- |
 | #11635450 | [link](https://ordinals.com/preview/5518d36079b3cc854dba0bd6497ec078fbaa996ebd53e908150c845d6a56a463i0) |
 | #11637749 | [link](https://ordinals.com/preview/af030674ee65b6bd72e71b92ddb4edbeafbc47768e2e412b7ff2415097447a2ci0) |
