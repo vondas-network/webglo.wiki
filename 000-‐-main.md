@@ -19,11 +19,6 @@ One of the first HTML5 + WebGL video art websites etched onto Bitcoin via the Or
 - Compact shaders—small code snippets with no size limits—power the visuals, making them modular and adaptable to any screen size, seamlessly bridging digital and physical realms.
 - It’s interactive, censorship-resistant, and permanently owned via Bitcoin’s immutable network—drawing tech-savvy and crypto-curious viewers into a fresh art form.
 
-# Protocol Restrictions
-* Standard limit: 4 MB per individual inscription, constrained by Bitcoin’s block size.
-* Practical limits: Often much smaller (e.g., 60 KB for images, 200 KB for GIFs) depending on the tool or service used.
-* Recursive inscriptions: Can exceed 4 MB in total size by combining multiple inscriptions, though each part remains under 4 MB.
-
 # Use Cases
 - Decentralized web technology (HTML + Javascript)
 - Decentralized code library storage
