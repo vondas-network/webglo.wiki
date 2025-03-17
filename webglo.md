@@ -411,3 +411,14 @@ OpenGL (Open Graphics Library) is a cross-language, multi-platform application p
 
 ## What is the difference between WebGL vs Three.js?
 WebGL is a low-level JavaScript API that renders 2D and 3D graphics directly in a web browser by tapping into the GPU, based on OpenGL standards. Three.js is a higher-level library built on top of WebGL, simplifying the creation of complex 3D scenes with user-friendly tools and abstractions, like pre-built shaders and camera controls.
+
+# References
+- [Ordinals protocol](https://github.com/casey/ord/blob/master/bip.mediawiki)
+- [Bitcoin NFTs? Ordinals Inscriptions Explained (Finding, Buying, & More)](https://nftnow.com/guides/bitcoin-nfts-ordinals-inscriptions-explained-finding-buying-more/)
+- [What are Bitcoin Ordinals?](https://www.bitstamp.net/learn/blockchain/what-are-bitcoin-ordinals/)
+- [GLSL Shaders](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/GLSL_Shaders)
+- [OpenGL](https://en.wikipedia.org/wiki/OpenGL)
+- [What is WebGL?](https://www.youtube.com/watch?v=f-9LEoYYvE4)
+- [What is a fragment shader?](https://thebookofshaders.com/01/)
+- [Xverse wallet](https://www.xverse.app/)
+- [What Are The Types Of Bitcoin Public Keys?](https://thebitcoinmanual.com/articles/types-btc-public-keys/)
