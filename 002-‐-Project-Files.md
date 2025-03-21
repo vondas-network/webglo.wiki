@@ -1,4 +1,5 @@
-# Links to Ordinals
+# INSCRIPTIONS
+
 | Inscription #   | On-chain Preview |
 | -------- | ------- |
 | #11635450 | [link](https://ordinals.com/preview/5518d36079b3cc854dba0bd6497ec078fbaa996ebd53e908150c845d6a56a463i0) |
