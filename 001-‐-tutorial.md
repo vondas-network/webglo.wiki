@@ -129,6 +129,7 @@ When the inscription has finished processing, check it out on [Ordinals.com](htt
   * Basic example running a _webglo_ example in the browser using HTML5 and Javascript. The file displays _webglo_ abstract video art when opened in the browser.
 
 [_webglo_ example mempool transaction](https://mempool.space/tx/af030674ee65b6bd72e71b92ddb4edbeafbc47768e2e412b7ff2415097447a2c)
+  * Link to the Bitcoin mempool displaying the transaction from this example. 
 
 [_webglo_ example Ordinal source link](https://ordinals.com/content/af030674ee65b6bd72e71b92ddb4edbeafbc47768e2e412b7ff2415097447a2ci0)
-
+  * Link to the inscription that was uploaded to the Bitcoin blockchain using the Ordinals protocol.
