@@ -75,11 +75,8 @@ For the tutorial, save the new file as _index.html_. Check to see if the shader 
 
 # BITCOIN
 
-## Inscribing to the Bitcoin blockchain
-
 We’ve tested it locally, and it runs as expected. It’s time to inscribe.
 
-## Inscribing the HTML file
 Go to [looksordinal](https://looksordinal.com/). It is a cost-effective site for self-custodial bulk inscriptions. The website looks like the image below. 
 
 <img height="40%" width="40%" src="https://miro.medium.com/v2/resize:fit:786/format:webp/1*gLEiaEzNXRz4a_0imbQFYg.png"/>
