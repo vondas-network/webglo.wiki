@@ -121,7 +121,7 @@ When the inscription has finished processing, check it out on [Ordinals.com](htt
 
 <img height="40%" width="40%" src="https://github.com/user-attachments/assets/fac848c3-3543-4ee0-963d-e5d9ea247949"/>
 
-## TEMPLATES, EXAMPLES, LINKS
+# TEMPLATES, EXAMPLES, LINKS
 [HTML5 + WebGL Template](https://gist.github.com/cskonopka/b3226e5fa5df876f54960b47cc6d8b85)
   * Basic example running WebGL in the browser using HTML5 and Javascript. The file displays a red box when opened in the browser.
 
