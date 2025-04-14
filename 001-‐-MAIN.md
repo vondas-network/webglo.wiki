@@ -22,9 +22,10 @@ Bitcoin Ordinals let people attach special information, like images or messages,
 - Public text document storage
 - Public image storage
 
-# Highlights
-* The dimensions of the web graphics are responsive and only limited by a device's dimensions.
+# Benefits
+* The dimensions of the web graphics are responsive and only limited by a device's dimensions. 
+* Ideal for sharing art 
 * No external dependencies; HTML5 + Javascript is all you need.
 * Example of Bitcoin Ordinals as decentralized public storage.
-* Bring abstract video art to Bitcoin
-* Portable, censorship-resistant, immutable
+* Brings abstract video art to Bitcoin.
+* Portable, censorship-resistant, immutable.
